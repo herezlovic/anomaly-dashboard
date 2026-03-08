@@ -6,7 +6,6 @@ export interface Sensor {
   noise: number;
   anomalyMag: number;
 }
-
 export interface Reading {
   raw: number;
   iso: number;
@@ -15,7 +14,6 @@ export interface Reading {
   isAnomaly: boolean;
   tick: number;
 }
-
 export interface Alert {
   sensor: string;
   value: string;
@@ -23,5 +21,4 @@ export interface Alert {
   severity: 'warning' | 'critical';
   time: string;
 }
-
 export type Status = 'normal' | 'warning' | 'critical';

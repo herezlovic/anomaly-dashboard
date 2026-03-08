@@ -1,4 +1,3 @@
-
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
   --bg: #070e1a; --surface: #0d1525; --surface2: #0a111e;
@@ -6,7 +5,7 @@
   --text: #c8d8f0; --text-dim: #5a6a8a; --text-faint: #3d5480;
   --green: #00e5a0; --yellow: #f5a623; --red: #ff3b5c;
   --blue: #5b8fff; --purple: #a78bfa;
-  --mono: 'DM Mono', monospace; --sans: 'Space Grotesk', sans-serif;
+  --mono: "DM Mono", monospace; --sans: "Space Grotesk", sans-serif;
 }
 body { background: var(--bg); color: var(--text); font-family: var(--sans); min-height: 100vh; }
 button { cursor: pointer; border: none; outline: none; font-family: var(--mono); }
